@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>DNP3 Simulator — Privacy Policy</title>
+<style>
+  body { font-family: -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+         max-width: 760px; margin: 40px auto; padding: 0 20px; line-height: 1.6;
+         color: #1a1a1a; }
+  h1 { font-size: 1.8em; } h2 { margin-top: 1.6em; font-size: 1.25em; }
+  code { background: #f0f2f5; padding: 1px 5px; border-radius: 4px; }
+  .muted { color: #666; font-size: 0.9em; }
+  a { color: #006689; }
+</style>
+</head>
+<body>
+  <h1>Privacy Policy — DNP3 Simulator</h1>
+  <p class="muted">Last updated: 23 June 2026</p>
+
+  <p>
+    <strong>DNP3 Simulator</strong> ("the app") is a free engineering tool for
+    testing DNP3 communications. It can act as a DNP3 master or as a DNP3
+    outstation (RTU) simulator, and includes a serial line monitor. This policy
+    explains how the app handles information.
+  </p>
+
+  <h2>Data we collect</h2>
+  <p>
+    <strong>None.</strong> The app does not collect, store, transmit, or share
+    any personal data. There are no user accounts, no analytics or tracking, no
+    advertising, and no third-party SDKs that gather information about you.
+  </p>
+
+  <h2>Data the app processes on your device</h2>
+  <p>
+    All work happens locally on your device. Configuration you create — such as
+    connection profiles, point lists, and console logs — is stored only in the
+    app's private storage on your device. It is never sent to us or to any third
+    party. You can export a point list or a console log to a file yourself, but
+    only you choose where that file goes (e.g. via the system share sheet).
+  </p>
+
+  <h2>Network and device connections</h2>
+  <p>
+    When <em>you</em> start a session, the app communicates over the network
+    (TCP/IP) or a connected USB/serial adapter with the DNP3 device or endpoint
+    <em>you</em> specify. These connections are made at your request, go only to
+    the address you enter, and are used solely to exchange DNP3 protocol
+    messages. The app initiates no other network communication.
+  </p>
+
+  <h2>Permissions and why they are used</h2>
+  <ul>
+    <li><strong>Internet / Network state</strong> — to open the DNP3 TCP
+        connection to the endpoint you configure.</li>
+    <li><strong>USB host</strong> — to talk to a USB-to-serial adapter when you
+        use the serial monitor or a serial DNP3 link.</li>
+    <li><strong>Foreground service</strong> — to keep an active DNP3 connection
+        (master polling or outstation listening) running while the app is in the
+        background, so the link is not dropped. A notification shows when it is
+        active.</li>
+    <li><strong>Notifications</strong> — to display the status of that active
+        connection.</li>
+  </ul>
+
+  <h2>Children</h2>
+  <p>The app is a technical/industrial tool and is not directed to children.</p>
+
+  <h2>Third-party components</h2>
+  <p>
+    The app embeds the open-source
+    <a href="https://github.com/stepfunc/dnp3">Step Function I/O DNP3 library</a>
+    to implement the protocol. The library runs locally and does not send data
+    anywhere on its own.
+  </p>
+
+  <h2>Changes to this policy</h2>
+  <p>
+    If this policy changes, the updated version will be published at this same
+    address with a new "last updated" date.
+  </p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy: <a href="mailto:cidtepole@gmail.com">cidtepole@gmail.com</a></p>
+</body>
+</html>
